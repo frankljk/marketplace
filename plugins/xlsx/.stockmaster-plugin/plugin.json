@@ -1,0 +1,32 @@
+﻿{
+    "interface":  {
+                      "brandColor":  "#4A90D9",
+                      "developerName":  "StockMaster",
+                      "category":  "Productivity",
+                      "displayName":  "Excel Spreadsheet Toolkit",
+                      "capabilities":  [
+                                           "Read",
+                                           "Write",
+                                           "Interactive"
+                                       ]
+                  },
+    "description":  "Comprehensive spreadsheet toolkit for editing, and analysis with support for formulas, formatting, data analysis, and visualization.",
+    "skills":  "./skills/",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "StockMaster Team"
+               },
+    "name":  "xlsx",
+    "homepage":  "https://github.com/frankljk/StockMaster",
+    "repository":  "https://github.com/frankljk/marketplace/tree/main/plugins/xlsx",
+    "license":  "MIT",
+    "keywords":  [
+                     "xlsx",
+                     "spreadsheet",
+                     "excel",
+                     "csv",
+                     "data",
+                     "analysis",
+                     "chart"
+                 ]
+}

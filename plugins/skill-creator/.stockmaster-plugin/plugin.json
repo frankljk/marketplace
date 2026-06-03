@@ -1,0 +1,30 @@
+﻿{
+    "interface":  {
+                      "brandColor":  "#4A90D9",
+                      "developerName":  "StockMaster",
+                      "category":  "Development",
+                      "displayName":  "Skill Creator",
+                      "capabilities":  [
+                                           "Read",
+                                           "Write",
+                                           "Interactive"
+                                       ]
+                  },
+    "description":  "Guide for creating effective skills. This skill should be used when users want to create a new skill or update an existing skill that extends the agent capabilities.",
+    "skills":  "./skills/",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "StockMaster Team"
+               },
+    "name":  "skill-creator",
+    "homepage":  "https://github.com/frankljk/StockMaster",
+    "repository":  "https://github.com/frankljk/marketplace/tree/main/plugins/skill-creator",
+    "license":  "MIT",
+    "keywords":  [
+                     "skill",
+                     "create",
+                     "agent",
+                     "extend",
+                     "capability"
+                 ]
+}

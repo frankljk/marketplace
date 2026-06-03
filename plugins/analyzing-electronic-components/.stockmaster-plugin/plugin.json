@@ -1,0 +1,30 @@
+﻿{
+    "interface":  {
+                      "brandColor":  "#4A90D9",
+                      "developerName":  "StockMaster",
+                      "category":  "Engineering",
+                      "displayName":  "Electronic Component Analyzer",
+                      "capabilities":  [
+                                           "Read",
+                                           "Interactive"
+                                       ]
+                  },
+    "description":  "Evidence-based research and comparison for electronic component part numbers (MPN), including datasheet lookup, naming convention decoding, and delta analysis.",
+    "skills":  "./skills/",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "StockMaster Team"
+               },
+    "name":  "analyzing-electronic-components",
+    "homepage":  "https://github.com/frankljk/StockMaster",
+    "repository":  "https://github.com/frankljk/marketplace/tree/main/plugins/analyzing-electronic-components",
+    "license":  "MIT",
+    "keywords":  [
+                     "electronic",
+                     "components",
+                     "datasheet",
+                     "MPN",
+                     "BOM",
+                     "comparison"
+                 ]
+}

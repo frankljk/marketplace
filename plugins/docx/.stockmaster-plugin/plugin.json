@@ -1,0 +1,31 @@
+﻿{
+    "interface":  {
+                      "brandColor":  "#4A90D9",
+                      "developerName":  "StockMaster",
+                      "category":  "Productivity",
+                      "displayName":  "Word Document Toolkit",
+                      "capabilities":  [
+                                           "Read",
+                                           "Write",
+                                           "Interactive"
+                                       ]
+                  },
+    "description":  "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction.",
+    "skills":  "./skills/",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "StockMaster Team"
+               },
+    "name":  "docx",
+    "homepage":  "https://github.com/frankljk/StockMaster",
+    "repository":  "https://github.com/frankljk/marketplace/tree/main/plugins/docx",
+    "license":  "MIT",
+    "keywords":  [
+                     "docx",
+                     "document",
+                     "word",
+                     "office",
+                     "editing",
+                     "formatting"
+                 ]
+}

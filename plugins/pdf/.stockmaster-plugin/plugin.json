@@ -1,0 +1,31 @@
+﻿{
+    "interface":  {
+                      "brandColor":  "#4A90D9",
+                      "developerName":  "StockMaster",
+                      "category":  "Productivity",
+                      "displayName":  "PDF Toolkit",
+                      "capabilities":  [
+                                           "Read",
+                                           "Write",
+                                           "Interactive"
+                                       ]
+                  },
+    "description":  "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms.",
+    "skills":  "./skills/",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "StockMaster Team"
+               },
+    "name":  "pdf",
+    "homepage":  "https://github.com/frankljk/StockMaster",
+    "repository":  "https://github.com/frankljk/marketplace/tree/main/plugins/pdf",
+    "license":  "MIT",
+    "keywords":  [
+                     "pdf",
+                     "document",
+                     "extract",
+                     "merge",
+                     "split",
+                     "form"
+                 ]
+}

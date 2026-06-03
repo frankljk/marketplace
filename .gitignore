@@ -1,0 +1,6 @@
+﻿# Bundled plugins (kept in main repo, not marketplace)
+plugins/inventory-search/
+
+# OS files
+.DS_Store
+Thumbs.db
